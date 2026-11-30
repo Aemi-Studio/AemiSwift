@@ -11,16 +11,16 @@ let package = Package(
     .library(name: "AemiTesting", targets: ["AemiTestingCompatibility"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/Aemi-Studio/aemi.git", revision: "7aca98cb8cccc833cbfd19f0fee50d29c69df163")
+    .package(url: "https://github.com/g-cqd/AemiLegacy.git", revision: "076556ad9ff6da80f3d71a1a1a3d4d6591ba7dd9")
   ],
   targets: [
     .target(
       name: "AemiConcurrency",
-      dependencies: [.product(name: "AemiCore", package: "aemi")]
+      dependencies: [.product(name: "AemiCore", package: "AemiLegacy")]
     ),
     .target(
       name: "AemiTestingCompatibility",
-      dependencies: [.product(name: "AemiTesting", package: "aemi")]
+      dependencies: [.product(name: "AemiTesting", package: "AemiLegacy")]
     ),
     .testTarget(
       name: "AemiTestingTests",
