@@ -11,7 +11,7 @@ let package = Package(
     .library(name: "AemiTesting", targets: ["AemiTestingCompatibility"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/g-cqd/AemiLegacy.git", revision: "2320071fe3c4c633126fe41092e85af53c8509e3")
+    .package(url: "https://github.com/g-cqd/AemiLegacy.git", revision: "52462a17a2d80c6ed33b12f613af7a60d1a0b677")
   ],
   targets: [
     .target(
